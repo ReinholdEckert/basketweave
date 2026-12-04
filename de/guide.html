@@ -55,7 +55,7 @@
 </div>
 
 <div class="container guide-layout">
-<aside class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><a href="#need">Bevor du loslegst</a><a href="#setup">In 5 Minuten eingerichtet</a><a href="#playlists">Playlisten auswählen</a><a href="#lock">Die PIN-Sperre</a><a href="#child">Was dein Kind sieht</a><a href="#kiosk">Kiosk-Modus</a><a href="#works">Was geht – und was nicht</a><a href="#tips">Gut zu wissen</a></aside>
+<aside class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><a href="#need">Bevor du loslegst</a><a href="#setup">In 5 Minuten eingerichtet</a><a href="#playlists">Playlisten auswählen</a><a href="#lock">Die PIN-Sperre</a><a href="#child">Was dein Kind sieht</a><a href="#tracks">Titelliste und Fortschritt</a><a href="#kiosk">Kiosk-Modus</a><a href="#works">Was geht – und was nicht</a><a href="#tips">Gut zu wissen</a></aside>
 <div class="guide-body">
 
 <section id="need">
@@ -128,7 +128,7 @@
     <li><strong>PIN ändern:</strong> Halte bei entsperrter Bearbeitung das geöffnete Schloss-Symbol <em>gedrückt</em>. Gib deine aktuelle PIN ein und lege dann eine neue fest und bestätige sie.</li>
     <li><strong>Wo sie gespeichert wird:</strong> nur auf deinem Gerät, verschleiert (gehasht). Sie wird nirgendwohin gesendet. Sie hält neugierige Kinder fern – keine entschlossenen Angreifer.</li>
   </ul>
-  <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>PIN vergessen?</strong> Eine Wiederherstellung gibt es bewusst nicht. Lösche die App und installiere sie neu – dabei werden auch deine erlaubten Playlisten und der Wiedergabeverlauf zurückgesetzt. Danach richtest du alles neu ein.</p></div>
+  <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>PIN vergessen?</strong> Eine Wiederherstellung gibt es bewusst nicht. Lösche die App und installiere sie neu – dabei werden auch deine erlaubten Playlisten, der Wiedergabeverlauf und der Hörfortschritt zurückgesetzt. Danach richtest du alles neu ein.</p></div>
 </section>
 
 <section id="child">
@@ -137,9 +137,40 @@
     <li><strong>Playlisten.</strong> Nur die, die du erlaubt hast – als große Cover-Kacheln.</li>
     <li><strong>Alben.</strong> Tippe auf eine Playlist, um ihre Alben als Raster aus Covern zu sehen. Tippe ein Album an, um es abzuspielen.</li>
     <li><strong>Mini-Player.</strong> Eine kompakte Leiste unten zeigt, was gerade läuft. Tippe darauf, um den vollen Player zu öffnen.</li>
-    <li><strong>Wiedergabe.</strong> Großes Cover, Titel und Interpret, Play/Pause, Vor/Zurück und ein Regler zum Springen im Titel.</li>
-    <li><strong>Macht dort weiter, wo du aufgehört hast.</strong> basketweave merkt sich Warteschlange und Position – auch nach dem Schließen der App oder einem Neustart.</li>
+    <li><strong>Wiedergabe.</strong> Großes Cover, Titel und Interpret, Play/Pause, Vor/Zurück und ein Regler zum Springen im Titel. Tippe aufs Cover, um die <a href="#tracks">Titelliste</a> des Albums zu sehen.</li>
+    <li><strong>Fortschritt auf einen Blick.</strong> Die Cover zeigen, welche Alben begonnen oder fertig gehört sind – siehe <a href="#tracks">Titelliste und Fortschritt</a>.</li>
+    <li><strong>Macht dort weiter, wo du aufgehört hast.</strong> basketweave merkt sich den letzten Titel und seine Position – auch nach dem Schließen der App oder einem Neustart.</li>
     <li><strong>Wiedergabe im Hintergrund.</strong> Die Musik läuft bei ausgeschaltetem Bildschirm weiter – mit Steuerung auf dem Sperrbildschirm oder in der Benachrichtigung.</li>
+  </ul>
+</section>
+
+<section id="tracks">
+  <h2>Titelliste und Fortschritt</h2>
+  <p>Viele Alben – vor allem Hörbücher – haben viele Titel. basketweave stellt das Album in den Mittelpunkt, lässt dich aber hineinschauen und zeigt, wie weit dein Kind schon gehört hat. Alles funktioniert mit Symbolen, lesen muss dafür niemand.</p>
+  <h3>Die Titelliste</h3>
+  <ul>
+    <li><strong>Öffnen:</strong> In der Wiedergabe zeigt ein Album mit mehr als einem Titel oben links auf dem Cover ein kleines Abzeichen: ein Listensymbol und die Anzahl der Titel. Tippe aufs Cover, und es dreht sich zur Titelliste des Albums um.</li>
+    <li><strong>Zu einem Titel springen:</strong> Tippe einen Titel an, um ihn von Anfang an zu spielen. Der laufende Titel ist hervorgehoben, und die Liste folgt mit, wenn ein Titel endet oder Vor/Zurück gedrückt wird.</li>
+    <li><strong>Schließen:</strong> Tippe oben auf das ✕. Nach 30 Sekunden ohne Benutzung dreht sie sich von selbst zurück zum Cover.</li>
+    <li>Ein Album mit nur einem Titel zeigt einfach sein Cover.</li>
+  </ul>
+  <h3>Was als gehört zählt</h3>
+  <ul>
+    <li>Ein Titel zählt als <strong>gehört</strong>, sobald 95 % davon gespielt wurden – bei ein- oder ausgeschaltetem Bildschirm. Schnelles Durchspringen markiert ihn nicht.</li>
+    <li><strong>Albumcover zeigen den Fortschritt</strong>, im Albumraster und in der Wiedergabe: einen dünnen weißen Balken am unteren Rand für ein begonnenes Album und ein Häkchen, sobald alle Titel gehört sind. Der Balken zählt Titel, nicht Minuten.</li>
+    <li>In der <strong>Titelliste</strong> haben gehörte Titel ein Häkchen.</li>
+    <li>Der Fortschritt gilt <strong>je Playlist</strong>: Dasselbe Album in zwei Playlisten wird getrennt gezählt.</li>
+  </ul>
+  <h3>Weitermachen, wo du aufgehört hast</h3>
+  <ul>
+    <li>Ein Album startet beim Antippen immer mit dem ersten Titel. Nur der zuletzt gespielte Titel geht nach dem Schließen der App genau an seiner Stelle weiter.</li>
+    <li>Ist ein Album teilweise gehört und der laufende Titel liegt vor dem ersten noch nicht gehörten, erscheint auf dem Cover ein <strong>Lesezeichen</strong>. Tippe darauf, um zu diesem Titel zu springen. In der Titelliste ist derselbe Titel mit einem Lesezeichen markiert.</li>
+  </ul>
+  <h3>Von vorn beginnen</h3>
+  <ul>
+    <li>Wird ein <strong>fertig gehörtes Album</strong> erneut abgespielt – aus dem Albumraster oder per Zurück –, werden seine Markierungen automatisch gelöscht.</li>
+    <li>Um ein Album von Hand zurückzusetzen, <strong>halte</strong> sein Cover <strong>gedrückt</strong> (im Albumraster oder in der Wiedergabe) und tippe auf den runden Pfeil. Dabei startet oder stoppt nichts, und der Pfeil verschwindet nach ein paar Sekunden, wenn du ihn nicht antippst. Mit einem Bildschirmleser ist das die Aktion „Fortschritt zurücksetzen“.</li>
+    <li>Der Fortschritt wird nur auf deinem Gerät gespeichert. Markierungen für Titel, Alben oder Playlisten, die es in Apple Music nicht mehr gibt, werden automatisch aufgeräumt.</li>
   </ul>
 </section>
 
@@ -166,6 +197,8 @@
       <ul>
         <li>Playlisten aus deiner Apple-Music-Mediathek, als Albumraster</li>
         <li>Play/Pause, Vor/Zurück und ein Regler zum Spulen</li>
+        <li>Eine Titelliste, um zu jedem Titel eines Albums zu springen</li>
+        <li>Fortschrittsanzeige für begonnene und fertig gehörte Alben, mit Lesezeichen zum Weitermachen</li>
         <li>Wiedergabe im Hintergrund mit Steuerung auf dem Sperrbildschirm bzw. in der Benachrichtigung</li>
         <li>Fortsetzen an der letzten Stelle</li>
         <li>Offline-Wiedergabe auf iOS für Playlisten, die in der Apple-Music-App geladen wurden</li>
