@@ -55,7 +55,7 @@
 </div>
 
 <div class="container guide-layout">
-<aside class="toc" aria-label="On this page"><p>On this page</p><a href="#need">Before you start</a><a href="#setup">Set up in 5 minutes</a><a href="#playlists">Choosing playlists</a><a href="#lock">The PIN lock</a><a href="#child">What your child sees</a><a href="#kiosk">Kiosk mode</a><a href="#works">What works — and what doesn’t</a><a href="#tips">Good to know</a></aside>
+<aside class="toc" aria-label="On this page"><p>On this page</p><a href="#need">Before you start</a><a href="#setup">Set up in 5 minutes</a><a href="#playlists">Choosing playlists</a><a href="#lock">The PIN lock</a><a href="#child">What your child sees</a><a href="#tracks">Track list and progress</a><a href="#kiosk">Kiosk mode</a><a href="#works">What works — and what doesn’t</a><a href="#tips">Good to know</a></aside>
 <div class="guide-body">
 
 <section id="need">
@@ -128,7 +128,7 @@
     <li><strong>Change the PIN:</strong> while editing is unlocked, <em>press and hold</em> the open lock icon. Enter your current PIN, then choose and confirm a new one.</li>
     <li><strong>Where it’s stored:</strong> only on your device, scrambled (hashed). It is never sent anywhere. It’s built to keep curious kids out, not determined attackers.</li>
   </ul>
-  <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>Forgot your PIN?</strong> There is no recovery by design. Delete and reinstall the app — this also resets your allowed playlists and playback history, then you can set everything up again.</p></div>
+  <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>Forgot your PIN?</strong> There is no recovery by design. Delete and reinstall the app — this also resets your allowed playlists, playback history and listening progress, then you can set everything up again.</p></div>
 </section>
 
 <section id="child">
@@ -137,9 +137,40 @@
     <li><strong>Playlists.</strong> Only the ones you allowed, as large artwork tiles.</li>
     <li><strong>Albums.</strong> Tap a playlist to see its albums as a grid of covers. Tap an album to play.</li>
     <li><strong>Mini player.</strong> A compact bar at the bottom shows what’s playing. Tap it to open the full player.</li>
-    <li><strong>Now Playing.</strong> Big artwork, title and artist, play/pause, previous/next, and a slider to jump around in the song.</li>
-    <li><strong>Picks up where you left off.</strong> basketweave remembers the queue and position, even after the app is closed or the device restarts.</li>
+    <li><strong>Now Playing.</strong> Big artwork, title and artist, play/pause, previous/next, and a slider to jump around in the song. Tap the cover to see the album’s <a href="#tracks">track list</a>.</li>
+    <li><strong>Progress at a glance.</strong> Covers show which albums are started or finished — see <a href="#tracks">Track list and progress</a>.</li>
+    <li><strong>Picks up where you left off.</strong> basketweave remembers the last song and its position, even after the app is closed or the device restarts.</li>
     <li><strong>Background playback.</strong> Music keeps playing with the screen off, with controls on the lock screen or in the notification.</li>
+  </ul>
+</section>
+
+<section id="tracks">
+  <h2>Track list and progress</h2>
+  <p>Many albums — audiobooks especially — have lots of tracks. basketweave keeps the album at the center, but lets you look inside it and shows how far your child has listened. It all works with symbols, so no reading is needed.</p>
+  <h3>The track list</h3>
+  <ul>
+    <li><strong>Open it:</strong> on Now Playing, an album with more than one track shows a small badge in the top-left corner of the cover: a list symbol and the number of tracks. Tap the cover and it turns over to show the album’s tracks.</li>
+    <li><strong>Jump to a track:</strong> tap any track to play it from its beginning. The track that’s playing is highlighted, and the list follows along when a track ends or previous/next is pressed.</li>
+    <li><strong>Close it:</strong> tap the ✕ at the top. After 30 seconds without use, it turns back to the cover by itself.</li>
+    <li>An album with a single track just shows its cover.</li>
+  </ul>
+  <h3>What counts as heard</h3>
+  <ul>
+    <li>A track counts as <strong>heard</strong> once 95% of it has played — with the screen on or off. Quickly skipping through a track doesn’t mark it.</li>
+    <li><strong>Album covers show progress</strong>, in the album grid and on Now Playing: a thin white bar along the bottom for an album that’s started, and a check mark once every track has been heard. The bar counts tracks, not minutes.</li>
+    <li>In the <strong>track list</strong>, heard tracks have a check mark.</li>
+    <li>Progress is kept <strong>per playlist</strong>: the same album in two playlists is tracked separately.</li>
+  </ul>
+  <h3>Carrying on where you stopped</h3>
+  <ul>
+    <li>Tapping an album always starts it at its first track. Only the song that was playing last continues at its exact position after the app was closed.</li>
+    <li>When an album is partly heard and the track that’s playing comes before the first one not heard yet, a <strong>bookmark</strong> appears on the cover. Tap it to jump to that track. The track list marks the same track with a bookmark.</li>
+  </ul>
+  <h3>Starting over</h3>
+  <ul>
+    <li>Playing a <strong>finished album</strong> again — from the album grid, or by going back into it with previous — clears its marks automatically.</li>
+    <li>To clear an album by hand, <strong>press and hold</strong> its cover (in the album grid or on Now Playing) and tap the round arrow. Nothing starts or stops, and the arrow disappears after a few seconds if you don’t tap it. With a screen reader, this is the action “Reset progress”.</li>
+    <li>Progress is stored only on your device. Marks for tracks, albums or playlists that are no longer in Apple Music are cleaned up automatically.</li>
   </ul>
 </section>
 
@@ -166,6 +197,8 @@
       <ul>
         <li>Playlists from your Apple Music library, shown as album grids</li>
         <li>Play/pause, previous/next and a seek slider</li>
+        <li>A track list to jump to any song of an album</li>
+        <li>Progress marks for started and finished albums, with a bookmark to carry on</li>
         <li>Background playback with lock-screen or notification controls</li>
         <li>Resuming where you left off</li>
         <li>Offline playback on iOS for playlists downloaded in the Apple Music app</li>
