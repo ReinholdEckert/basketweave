@@ -126,6 +126,7 @@
     <li><strong>Lock:</strong> tap the lock icon, create a 6-digit PIN, and confirm it.</li>
     <li><strong>Unlock:</strong> <em>press and hold</em> the lock icon and enter your PIN. A plain tap isn’t enough — that’s on purpose.</li>
     <li><strong>Change the PIN:</strong> while editing is unlocked, <em>press and hold</em> the open lock icon. Enter your current PIN, then choose and confirm a new one.</li>
+    <li><strong>Wrong guesses:</strong> after five wrong PINs in a row, basketweave pauses PIN entry for 30 seconds.</li>
     <li><strong>Where it’s stored:</strong> only on your device, scrambled (hashed). It is never sent anywhere. It’s built to keep curious kids out, not determined attackers.</li>
   </ul>
   <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>Forgot your PIN?</strong> There is no recovery by design. Delete and reinstall the app — this also resets your allowed playlists, playback history and listening progress, then you can set everything up again.</p></div>
@@ -154,6 +155,9 @@
     <li><strong>Close it:</strong> tap the ✕ at the top. After 30 seconds without use, it turns back to the cover by itself.</li>
     <li>An album with a single track just shows its cover.</li>
   </ul>
+  <div class="guide-shots">
+    <figure class="phone "><div class="phone-body"><div class="phone-screen"><div class='mock'><div class='bar'><span></span><span></span></div><div class='art'></div><div class='line w60 center' style='margin-top:10px'></div><div class='line w40 center'></div><div class='slider'></div><div class='ctrls'><b></b><b class='play'></b><b></b></div></div><img class="shot" src="assets/screens/en/tracklist.jpg" alt="The track list open on the Now Playing cover" loading="lazy" onerror="if(this.dataset.fb&&!this.dataset.t){this.dataset.t=1;this.src=this.dataset.fb}else{this.remove()}"></div></div><figcaption>The track list</figcaption></figure>
+  </div>
   <h3>What counts as heard</h3>
   <ul>
     <li>A track counts as <strong>heard</strong> once 95% of it has played — with the screen on or off. Quickly skipping through a track doesn’t mark it.</li>
@@ -180,7 +184,7 @@
   <h3><span class="tag">iOS</span> iPhone &amp; iPad</h3>
   <p>basketweave detects <strong>Guided Access</strong> automatically. While it is running, the lock and edit buttons are hidden and your child can’t leave the app; end it and they come back. Turn it on under Settings → Accessibility → Guided Access, then triple-click the side button inside basketweave to start it.</p>
   <p>Need more? Open <strong>Settings → basketweave</strong> and switch on <strong>Kiosk Mode</strong> to hide the buttons permanently, whether or not Guided Access is running. To change playlists later, switch it off again.</p>
-  <p><strong>For advanced users:</strong> if you manage your child’s iPhone or iPad with MDM (mobile device management), <strong>Single App Mode</strong> gives the best experience. It locks the device to basketweave, and basketweave hides the lock and edit buttons automatically, just like in Guided Access.</p>
+  <p><strong>For advanced users:</strong> if you manage your child’s iPhone or iPad with MDM (mobile device management), the device can be locked to basketweave. With <strong>Single App Mode</strong>, your MDM does the locking. With <strong>Autonomous Single App Mode</strong> (supervised device, basketweave allowed in your MDM profile), basketweave locks the device itself whenever it is opened with <strong>Kiosk Mode</strong> switched on and a PIN set; set the PIN first, with Kiosk Mode off. To leave that lock, press and hold the top-left corner of the screen for 5 seconds and enter your PIN. In both cases basketweave hides the lock and edit buttons automatically, just like in Guided Access.</p>
   <div class="guide-shots">
     <figure class="phone "><div class="phone-body"><div class="phone-screen"><div class='mock'><div class='bar'><i></i><span>basketweave</span><i></i></div><div class='row' style='margin-top:6%'><div class='center' style='flex:1;font-weight:600;font-size:1.25em'>Kiosk Mode</div><div class='tg'></div></div><div class='line w80' style='margin:4px 4px 0'></div><div class='line w60' style='margin:0 4px'></div></div><img class="shot" src="assets/screens/en/settings.jpg" alt="The Kiosk Mode switch in the iOS Settings app" loading="lazy" onerror="if(this.dataset.fb&&!this.dataset.t){this.dataset.t=1;this.src=this.dataset.fb}else{this.remove()}"></div></div><figcaption>Kiosk Mode in Settings</figcaption></figure>
   </div>
