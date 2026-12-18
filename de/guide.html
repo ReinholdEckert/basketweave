@@ -126,6 +126,7 @@
     <li><strong>Sperren:</strong> Tippe auf das Schloss-Symbol, lege eine 6-stellige PIN fest und bestätige sie.</li>
     <li><strong>Entsperren:</strong> <em>Halte</em> das Schloss-Symbol <em>gedrückt</em> und gib deine PIN ein. Einfaches Antippen genügt nicht – das ist Absicht.</li>
     <li><strong>PIN ändern:</strong> Halte bei entsperrter Bearbeitung das geöffnete Schloss-Symbol <em>gedrückt</em>. Gib deine aktuelle PIN ein und lege dann eine neue fest und bestätige sie.</li>
+    <li><strong>Falsche Eingaben:</strong> Nach fünf falschen PINs hintereinander pausiert basketweave die PIN-Eingabe für 30 Sekunden.</li>
     <li><strong>Wo sie gespeichert wird:</strong> nur auf deinem Gerät, verschleiert (gehasht). Sie wird nirgendwohin gesendet. Sie hält neugierige Kinder fern – keine entschlossenen Angreifer.</li>
   </ul>
   <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><p><strong>PIN vergessen?</strong> Eine Wiederherstellung gibt es bewusst nicht. Lösche die App und installiere sie neu – dabei werden auch deine erlaubten Playlisten, der Wiedergabeverlauf und der Hörfortschritt zurückgesetzt. Danach richtest du alles neu ein.</p></div>
@@ -154,6 +155,9 @@
     <li><strong>Schließen:</strong> Tippe oben auf das ✕. Nach 30 Sekunden ohne Benutzung dreht sie sich von selbst zurück zum Cover.</li>
     <li>Ein Album mit nur einem Titel zeigt einfach sein Cover.</li>
   </ul>
+  <div class="guide-shots">
+    <figure class="phone "><div class="phone-body"><div class="phone-screen"><div class='mock'><div class='bar'><span></span><span></span></div><div class='art'></div><div class='line w60 center' style='margin-top:10px'></div><div class='line w40 center'></div><div class='slider'></div><div class='ctrls'><b></b><b class='play'></b><b></b></div></div><img class="shot" src="../assets/screens/de/tracklist.jpg" data-fb="../assets/screens/en/tracklist.jpg" alt="Die geöffnete Titelliste auf dem Cover der Wiedergabe" loading="lazy" onerror="if(this.dataset.fb&&!this.dataset.t){this.dataset.t=1;this.src=this.dataset.fb}else{this.remove()}"></div></div><figcaption>Die Titelliste</figcaption></figure>
+  </div>
   <h3>Was als gehört zählt</h3>
   <ul>
     <li>Ein Titel zählt als <strong>gehört</strong>, sobald 95 % davon gespielt wurden – bei ein- oder ausgeschaltetem Bildschirm. Schnelles Durchspringen markiert ihn nicht.</li>
@@ -180,7 +184,7 @@
   <h3><span class="tag">iOS</span> iPhone &amp; iPad</h3>
   <p>basketweave erkennt den <strong>Geführten Zugriff</strong> automatisch. Solange er läuft, sind Sperr- und Bearbeiten-Button ausgeblendet und dein Kind kann die App nicht verlassen; beendest du ihn, sind sie wieder da. Aktiviere ihn unter Einstellungen → Bedienungshilfen → Geführter Zugriff und drücke in basketweave dreimal die Seitentaste, um ihn zu starten.</p>
   <p>Du brauchst mehr? Öffne <strong>Einstellungen → basketweave</strong> und aktiviere den <strong>Kiosk-Modus</strong>, um die Buttons dauerhaft auszublenden – egal, ob der Geführte Zugriff läuft. Um Playlisten später zu ändern, schaltest du ihn wieder aus.</p>
-  <p><strong>Für fortgeschrittene Nutzer:</strong> Wenn du das iPhone oder iPad deines Kindes per MDM (Mobilgeräteverwaltung) verwaltest, bietet der <strong>Einzel-App-Modus</strong> das beste Erlebnis. Er sperrt das Gerät auf basketweave, und basketweave blendet Sperr- und Bearbeiten-Button automatisch aus – genau wie beim Geführten Zugriff.</p>
+  <p><strong>Für fortgeschrittene Nutzer:</strong> Wenn du das iPhone oder iPad deines Kindes per MDM (Mobilgeräteverwaltung) verwaltest, lässt sich das Gerät auf basketweave sperren. Beim <strong>Einzel-App-Modus</strong> übernimmt dein MDM die Sperre. Beim <strong>Autonomen Einzel-App-Modus</strong> (betreutes Gerät, basketweave in deinem MDM-Profil erlaubt) sperrt basketweave das Gerät selbst, sobald es geöffnet wird, der <strong>Kiosk-Modus</strong> aktiviert und eine PIN festgelegt ist; lege die PIN zuerst fest, bei ausgeschaltetem Kiosk-Modus. Zum Verlassen dieser Sperre halte die obere linke Ecke des Bildschirms 5 Sekunden lang gedrückt und gib deine PIN ein. In beiden Fällen blendet basketweave Sperr- und Bearbeiten-Button automatisch aus – genau wie beim Geführten Zugriff.</p>
   <div class="guide-shots">
     <figure class="phone "><div class="phone-body"><div class="phone-screen"><div class='mock'><div class='bar'><i></i><span>basketweave</span><i></i></div><div class='row' style='margin-top:6%'><div class='center' style='flex:1;font-weight:600;font-size:1.25em'>Kiosk-Modus</div><div class='tg'></div></div><div class='line w80' style='margin:4px 4px 0'></div><div class='line w60' style='margin:0 4px'></div></div><img class="shot" src="../assets/screens/de/settings.jpg" data-fb="../assets/screens/en/settings.jpg" alt="Der Schalter für den Kiosk-Modus in der Einstellungen-App" loading="lazy" onerror="if(this.dataset.fb&&!this.dataset.t){this.dataset.t=1;this.src=this.dataset.fb}else{this.remove()}"></div></div><figcaption>Kiosk-Modus in den Einstellungen</figcaption></figure>
   </div>
