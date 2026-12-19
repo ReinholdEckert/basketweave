@@ -119,20 +119,31 @@ p { margin: 0 0 1em; }
 }
 .chip svg { width: 16px; height: 16px; stroke: var(--accent); }
 
-/* ---------- Store buttons ---------- */
-.store-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.store-btn {
-  display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center;
-  min-width: 170px; padding: 10px 22px 11px; border-radius: 14px; line-height: 1.15;
-  background: #181612; color: #fff; border: 1px solid #3a352c;
-  box-shadow: 0 6px 18px rgba(30,20,5,.22); transition: transform .15s, box-shadow .2s;
+/* ---------- Store badges ----------
+   Official "Download on the App Store" / "Get it on Google Play" badges (assets/badges/*.svg), used exactly as
+   supplied -- never recolour, crop or re-draw them. EN pages use *-en.svg, DE pages *-de.svg.
+   Google's rules: its badge must be at least as large as the Apple one (both are 48px high here), clear space of
+   1/4 badge height on all sides (12px; gap and padding below are larger), minimum height 28px, solid background
+   with enough contrast. Google's badge is always black, so in dark mode the badges sit on a cream plate
+   (.store-btns = two badges, .platform-cta = one badge). In light mode they sit directly on the page.
+   The badge links open in a new tab (target="_blank" in the HTML) so visitors keep the site open. */
+.store-btns, .platform-cta {
+  --badge-h: 48px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 16px;
+  width: fit-content; max-width: 100%;
+  -webkit-user-select: none; user-select: none; /* nothing to select here: no text cursor over the badges */
 }
-.store-btn:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(30,20,5,.3); }
-.store-btn .sb-small { font-size: .7rem; letter-spacing: .02em; opacity: .8; }
-.store-btn .sb-big { font-size: 1.28rem; font-weight: 650; letter-spacing: -0.02em; }
-@media (prefers-color-scheme: dark) { .store-btn { background: #f4efe6; color: #181612; border-color: transparent; } }
+.store-btns { justify-content: center; margin-inline: auto; }
+.badge { display: block; line-height: 0; border-radius: 10px; cursor: pointer; }
+.badge img { display: block; height: var(--badge-h); width: auto; cursor: pointer; transition: transform .15s; }
+.badge:hover img { transform: translateY(-2px); } /* only the image lifts; the link's hit area stays put, so no hover flicker at its lower edge */
+.badge:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 480px) { .store-btns, .platform-cta { --badge-h: 44px; } }
+@media (prefers-color-scheme: dark) {
+  .store-btns, .platform-cta { background: var(--ink); /* cream in dark mode */ padding: 14px 18px; border-radius: 18px; }
+}
 .sublinks { display: flex; gap: 22px; justify-content: center; margin: 18px 0 22px; font-weight: 600; font-size: .98rem; }
-.platform-cta { margin-top: 22px; }
+.platform-cta { margin-top: 22px; } /* layout and dark-mode plate: see Store badges above */
 
 /* ---------- Icons ---------- */
 .icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
