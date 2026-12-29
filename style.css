@@ -166,9 +166,11 @@ p { margin: 0 0 1em; }
 }
 .hero > .container { position: relative; }
 .eyebrow { display: inline-block; font-size: .8rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
-.hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); font-weight: 750; letter-spacing: -0.04em; max-width: 14ch; margin: 0 auto 20px; }
+/* One line per sentence, also on small phones; German is longer, so it gets a smaller limit. */
+.hero h1 { font-size: min(10.6vw, clamp(2.6rem, 7vw, 5rem)); font-weight: 750; letter-spacing: -0.04em; max-width: 20ch; margin: 0 auto 20px; }
+html[lang="de"] .hero h1 { font-size: min(8.8vw, clamp(2.6rem, 7vw, 5rem)); }
 .hero h1 em { font-style: normal; color: var(--accent); display: inline-block; }
-.hero .lede { font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--muted); max-width: 36em; margin: 0 auto 32px; line-height: 1.45; }
+.hero .lede { font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--muted); max-width: 36em; margin: 0 auto 32px; line-height: 1.45; text-wrap: balance; }
 .hero .actions { margin-bottom: 4px; }
 .hero .chips { justify-content: center; margin-bottom: 10px; }
 .hero-phones { display: flex; justify-content: center; align-items: flex-end; gap: clamp(10px, 3vw, 36px); margin-top: 52px; }
